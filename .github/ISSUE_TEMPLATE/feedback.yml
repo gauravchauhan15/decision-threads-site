@@ -1,0 +1,40 @@
+name: Feedback
+description: Tell us how Decision Threads worked for you
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out secrets and anything private.
+  - type: textarea
+    id: deciding
+    attributes:
+      label: What were you deciding (optional, no secrets)
+    validations:
+      required: false
+  - type: dropdown
+    id: changed
+    attributes:
+      label: Did threads change your choice?
+      options:
+        - "Yes"
+        - "No"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong-branch
+    attributes:
+      label: Wrong-branch avoided story
+      description: Did a thread show you a path you would have regretted?
+    validations:
+      required: false
+  - type: textarea
+    id: stats
+    attributes:
+      label: Paste /threads-stats (optional)
+      description: Aggregate counts only. Used only to improve the plugin and deleted on request.
+      render: json
+    validations:
+      required: false
